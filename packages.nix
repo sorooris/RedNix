@@ -384,7 +384,7 @@ let
       apkleaks
       apktool
       dex2jar
-      ghost
+      # ghost
       mobsf
       morf
       otadump
